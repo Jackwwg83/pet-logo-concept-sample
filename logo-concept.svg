@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Pet app logo concept</title>
+  <desc id="desc">A clean dog and cat inspired paw logo concept with a color palette.</desc>
+  <rect width="1200" height="900" fill="#FFF7ED"/>
+  <g transform="translate(220 110)">
+    <rect x="0" y="0" width="760" height="560" rx="56" fill="#25364D"/>
+    <g transform="translate(140 58)">
+      <path d="M104 156 C56 96 45 42 78 24 C112 6 168 45 197 116 C220 83 261 64 310 64 C359 64 400 83 423 116 C452 45 508 6 542 24 C575 42 564 96 516 156 C550 197 570 249 570 307 C570 435 462 508 310 508 C158 508 50 435 50 307 C50 249 70 197 104 156 Z" fill="#FFF7ED"/>
+      <circle cx="229" cy="258" r="22" fill="#25364D"/>
+      <circle cx="391" cy="258" r="22" fill="#25364D"/>
+      <path d="M286 323 C300 337 320 337 334 323" fill="none" stroke="#25364D" stroke-width="18" stroke-linecap="round"/>
+      <path d="M310 291 C331 291 346 303 346 318 C346 337 330 350 310 350 C290 350 274 337 274 318 C274 303 289 291 310 291 Z" fill="#F47C63"/>
+      <path d="M189 398 C209 365 238 350 268 360 C296 369 307 395 291 423 C273 455 231 464 202 445 C181 431 175 421 189 398 Z" fill="#F47C63" opacity="0.95"/>
+      <path d="M431 398 C411 365 382 350 352 360 C324 369 313 395 329 423 C347 455 389 464 418 445 C439 431 445 421 431 398 Z" fill="#F47C63" opacity="0.95"/>
+    </g>
+  </g>
+  <text x="600" y="760" text-anchor="middle" font-family="Avenir Next, Inter, Arial, sans-serif" font-size="92" font-weight="700" fill="#25364D" letter-spacing="0">PAWLY</text>
+  <text x="600" y="818" text-anchor="middle" font-family="Avenir Next, Inter, Arial, sans-serif" font-size="29" fill="#1F2933" letter-spacing="0">pet care logo concept and app icon direction</text>
+  <g transform="translate(376 842)">
+    <circle cx="0" cy="0" r="18" fill="#25364D"/>
+    <circle cx="58" cy="0" r="18" fill="#F47C63"/>
+    <circle cx="116" cy="0" r="18" fill="#FFF7ED" stroke="#25364D" stroke-width="2"/>
+    <circle cx="174" cy="0" r="18" fill="#7BC7B8"/>
+    <circle cx="232" cy="0" r="18" fill="#1F2933"/>
+  </g>
+</svg>
